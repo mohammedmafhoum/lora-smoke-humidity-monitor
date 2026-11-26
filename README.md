@@ -39,20 +39,6 @@ A wireless IoT monitoring system that detects smoke and measures humidity (and t
 
 - Python
 
-## Run it
-
-```bash
-git clone https://github.com/mohammedmafhoum/lora-smoke-humidity-monitor.git
-cd lora-smoke-humidity-monitor
-pip install -r requirements.txt
-python sender.py     # on the sensor node
-python receiver.py   # on the receiver
-```
-
-## Photos
-
-_Add photos of the sensor setup and the received data here._
-
 ## My role
 
 I designed and built the whole project myself: the wiring, the sensor code, the LoRa communication and the alerts.
